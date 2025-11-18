@@ -1,0 +1,53 @@
+.confirmation-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 60vh;
+}
+
+.confirmation {
+  text-align: center;
+  background: white;
+  padding: 40px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  max-width: 500px;
+  width: 100%;
+}
+
+.confirmation.success {
+  color: var(--success-color);
+}
+
+.confirmation.error {
+  color: var(--danger-color);
+}
+
+.confirmation-icon {
+  margin-bottom: 20px;
+}
+
+.confirmation h2 {
+  margin-bottom: 15px;
+  font-size: 1.8rem;
+}
+
+.confirmation p {
+  margin-bottom: 25px;
+  color: var(--text-color);
+}
+
+.continue-shopping-btn {
+  background-color: var(--primary-color);
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: var(--radius);
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.3s;
+}
+
+.continue-shopping-btn:hover {
+  background-color: var(--secondary-color);
+}
