@@ -29,6 +29,7 @@ body {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
+  overflow-x: hidden;
 }
 
 .main-content {
@@ -40,8 +41,10 @@ body {
 }
 
 .section-title {
-  font-size: 1.8rem;
-  margin-bottom: 20px;
+  font-size: 1.7rem;
+  margin-bottom: 28px;
+  margin-top: 0;
   color: var(--primary-color);
   font-weight: 600;
+  letter-spacing: -0.5px;
 }
